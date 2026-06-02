@@ -2,19 +2,19 @@
 
 ## Purpose
 
-Create a lightweight professional repository for developing TradingView Pine Script indicators and strategies locally, while keeping the actual execution and visual validation inside TradingView's Pine Editor.
+Create a lightweight professional public GitHub repository for developing TradingView Pine Script indicators and strategies, while keeping the actual execution and visual validation inside TradingView's Pine Editor.
 
 The repository should be optimal for early trading research: simple enough to use daily, structured enough to version scripts, repeat tests, document assumptions, and avoid mixing experiments with production-ready Pine code.
 
 ## Scope
 
-The initial repository will include:
+The initial GitHub repository will include:
 
 - Pine Script v5 examples for one indicator and one strategy.
 - Reusable templates for new indicators and strategies.
 - Documentation for workflow, style conventions, and manual backtesting.
 - Journals for trade ideas and test results.
-- Git initialized with a clean first commit history.
+- Git initialized with a clean commit history and pushed to GitHub as a public repository named `tradingview-pine-lab`.
 
 The initial repository will not include broker automation, live trading execution, paid data integrations, or external Python/JavaScript analysis tooling. Those can be added later only if the Pine workflow needs them.
 
@@ -52,13 +52,13 @@ Scripts should avoid hidden behavior. Defaults should be conservative, and each 
 
 ## Workflow
 
-Development happens locally in this repository. Execution, chart inspection, and strategy tester results happen in TradingView. The expected loop is:
+Development can happen from any clone of the GitHub repository. Execution, chart inspection, and strategy tester results happen in TradingView. The expected loop is:
 
 1. Create or edit a `.pine` file locally.
 2. Copy the script into TradingView's Pine Editor.
 3. Run it on a defined symbol and timeframe.
 4. Record assumptions and results in `journals/test-results.md`.
-5. Commit only changes that have a clear purpose and recorded test context.
+5. Commit and push only changes that have a clear purpose and recorded test context.
 
 ## Error Handling And Risk Controls
 
@@ -74,6 +74,8 @@ Verification for the initial scaffold is file-based:
 - Confirm Pine files are present and use `//@version=5`.
 - Confirm documentation explains how to copy scripts into TradingView and record results.
 - Confirm Git is initialized and the scaffold is committed.
+- Confirm the public GitHub repository exists and contains the pushed scaffold.
+- Confirm the temporary local scaffold directory is removed after the remote push is verified.
 
 Trading logic validation remains manual in TradingView's Strategy Tester and must be documented per test run.
 
@@ -81,8 +83,10 @@ Trading logic validation remains manual in TradingView's Strategy Tester and mus
 
 The work is complete when:
 
-- `C:\Users\alfre\tradingview-pine-lab` is a Git repository.
+- A public GitHub repository named `tradingview-pine-lab` exists under the authenticated GitHub account.
 - The repository contains the structure listed above.
 - Example Pine scripts and templates are syntactically reasonable Pine Script v5 starting points.
 - Documentation supports a repeatable TradingView workflow.
 - The scaffold has been verified locally and committed.
+- The scaffold has been pushed to GitHub.
+- The temporary local directory `C:\Users\alfre\tradingview-pine-lab` has been removed after successful remote verification.

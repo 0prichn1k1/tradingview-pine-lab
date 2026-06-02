@@ -1,0 +1,17 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local notes and exports
+*.log
+*.tmp
+exports/
+data/
+
+# Keep Pine and Markdown sources versioned
+!*.pine
+!*.md
